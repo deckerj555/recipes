@@ -45,6 +45,7 @@ GitHub shows that block as a table at the top of the recipe. The index below gro
 | [Dream Biscuits and Sausage Gravy](biscuits-and-sausage-gravy.md) |  | claude, main, breakfast, pork, sausage, stovetop, quick, mild |
 | [Flat Iron Steak with Chanterelle Pan Sauce](flat-iron-chanterelle-pan-sauce.md) |  | claude, main, beef, steak, mushrooms, stovetop |
 | [Ham Bone Lentil Soup](ham-bone-lentil-soup.md) |  | claude, main, soup, pork, leftovers, slow-cooker, freezer |
+| [Hurst's HamBeens 15 Bean Soup](bean-soup.md) |  | claude, hursts, main, soup, pork, stovetop, make-ahead, freezer |
 | [Italian Herb Sausages, Garlicky Kale & Brown Sugar Acorn Squash](sausages-kale-acorn-squash.md) |  | claude, main, pork, sausage, roasted, fall |
 | [Italian-Herb Pork Chops with Sautéed Apples and Roasted Delicata](italian-herb-pork-chops.md) |  | claude, main, pork, roasted, one-pan, fall |
 | [Kenji's Ski House Soup](ski-house-soup.md) |  | claude, kenji, main, soup, vegetarian, stovetop, mild |
