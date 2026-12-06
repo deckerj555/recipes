@@ -47,6 +47,7 @@ GitHub shows that block as a table at the top of the recipe. The index below gro
 | [Ham Bone Lentil Soup](ham-bone-lentil-soup.md) |  | claude, main, soup, pork, leftovers, slow-cooker, freezer |
 | [Hurst's HamBeens 15 Bean Soup](bean-soup.md) |  | claude, hursts, main, soup, pork, stovetop, make-ahead, freezer |
 | [Italian Herb Sausages, Garlicky Kale & Brown Sugar Acorn Squash](sausages-kale-acorn-squash.md) |  | claude, main, pork, sausage, roasted, fall |
+| [Italian Sausage, Beans, and Greens](sausage-beans-greens.md) |  | claude, chef-john, main, pork, sausage, italian, stovetop, mild |
 | [Italian-Herb Pork Chops with Sautéed Apples and Roasted Delicata](italian-herb-pork-chops.md) |  | claude, main, pork, roasted, one-pan, fall |
 | [Kenji's Ski House Soup](ski-house-soup.md) |  | claude, kenji, main, soup, vegetarian, stovetop, mild |
 | [Kenji's Weeknight Mushroom Pasta](kenji-mushroom-pasta.md) |  | claude, kenji, main, pasta, mushrooms, italian, stovetop, quick, mild |
