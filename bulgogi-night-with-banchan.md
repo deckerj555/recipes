@@ -13,20 +13,20 @@ Uses one batch of [Bulgogi Marinade](bulgogi-marinade.md).
 
 ## Ingredients
 
-- 2 lb beef skirt steak or flat iron steak
+- 900 g beef skirt steak or flat iron steak (2 lb)
 - 1 batch bulgogi marinade (see Bulgogi Marinade), divided
-- 8 oz shiitake mushrooms, stemmed and sliced
-- 1 medium daikon radish, peeled and cut into matchsticks
-- ½ cup rice vinegar
-- 3 tbsp sugar
+- 225 g shiitake mushrooms (8 oz), stemmed and sliced
+- 1 medium daikon radish (about 450 g), peeled and cut into matchsticks
+- 120 g rice vinegar (½ cup)
+- 38 g sugar (3 tbsp)
 - 1 tsp kosher salt (for the pickles)
-- ½ head napa cabbage, sliced into thin ribbons
-- 2 carrots, julienned
+- ½ head napa cabbage (about 500 g), sliced into thin ribbons
+- 2 carrots (about 200 g), julienned
 - 4 spring onions or scallions, thinly sliced, divided
 - 1 tbsp toasted sesame oil (for the slaw)
 - 1 tbsp rice vinegar (for the slaw)
 - 2 tbsp toasted sesame seeds
-- 2 cups short-grain white rice, cooked
+- 400 g short-grain white rice (2 cups), cooked
 - 1 tbsp neutral oil, for the pan or grill
 
 ## Steps
