@@ -13,14 +13,14 @@ Used in [Bulgogi Night with Banchan](bulgogi-night-with-banchan.md).
 
 ## Ingredients
 
-- ½ Asian pear (or 1 small Bartlett pear), peeled and grated
-- ⅓ cup soy sauce
-- 3 tbsp brown sugar (or 2 Tbsp sugar + 1 Tbsp honey)
+- ½ Asian pear (about 150 g), or 1 small Bartlett pear, peeled and grated
+- 90 g soy sauce (⅓ cup)
+- 40 g brown sugar (3 tbsp), or 25 g sugar (2 tbsp) + 1 tbsp honey
 - 2 tbsp toasted sesame oil
 - 2 tbsp mirin or rice wine
 - 6 garlic cloves, finely grated
 - 1 tbsp fresh ginger, finely grated
-- ¼ yellow onion, grated
+- ¼ yellow onion (about 50 g), grated
 - 3 spring onions, thinly sliced
 - 1 tbsp toasted sesame seeds
 - ½ tsp black pepper
