@@ -60,6 +60,12 @@ original: https://claude.ai/code/session_01C71v8oaNmx3eNexfsADY2e
 
 **Short ribs.** Little Seven Seven Ranch's Short Rib Special, 4# pack (8 left), is the right amount. Bowdish's 3.6–4.0# pack (1 left) works too. You want English-cut ribs (thick chunks, one bone each), not thin flanken strips. If the dish is too crowded for one layer, use a small roasting pan instead.
 
+**No marmalade?** The marmalade brings sugar for gloss, pectin for set, and bitter peel so the glaze isn't only sweet. Swap any of these for the 160 g, keeping the vinegar either way:
+
+- 160 g apricot jam or preserves (½ cup) plus the zest of ½ orange. The closest match; it sets the same way in the same time.
+- 160 g whole-berry cranberry sauce or red currant jelly (½ cup), with orange zest if you have it. Tarter and redder, and it matches the braise.
+- 100 g brown sugar (½ cup packed) or 120 g honey (⅓ cup), plus the zest and juice of 1 orange. No pectin, so it stays looser: reduce a few minutes longer, until it coats a spoon, and watch honey near the end since it browns fast.
+
 **Heat.** The original tops the ribs with quick-pickled Fresno chiles and ginger. They're left out here to keep it mild.
 
 Adapted from Genevieve Ko's Cranberry Glazed Short Ribs, NYT Cooking (written for 8–10 lb): https://cooking.nytimes.com/recipes/796327035-cranberry-glazed-short-ribs-with-pickled-chiles
