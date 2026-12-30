@@ -1,22 +1,31 @@
 ---
 title: Potato Gnocchi with Brown Butter, Pepitas & Basil
+serves: 4
 tags: [claude, main, pasta, vegetarian, italian, stovetop, make-ahead, freezer, mild]
 original: https://claude.ai/code/session_01C71v8nE3PYbwr8Kw4uPYEm
 ---
 
 # Potato Gnocchi with Brown Butter, Pepitas & Basil
 
-*Baked-potato gnocchi with brown butter, toasted pepitas, lemon and basil — light, nutty, nothing heavy behind it*
+*Baked-russet gnocchi in a glossy brown butter sauce with toasted pepitas, lemon and basil. Weighing the riced potato is what keeps them light. About 1½ hours.*
+
+<!-- Flour ratio and microwave-then-bake method: https://www.americastestkitchen.com/recipes/6683-potato-gnocchi-with-browned-butter-and-sage -->
 
 ## Ingredients
 
-- 1.1 kg russet potatoes (2½ lb), similar size, scrubbed and dried
-- 190 g all-purpose flour (1½ cups), plus more for dusting and as needed
-- 1 large egg, beaten
+**Gnocchi**
+
+- 1.2 kg russet potatoes (about 2⅔ lb), similar size, scrubbed and dried; you need 600 g after ricing
+- 150 g all-purpose flour (scant 1¼ cups), plus more for dusting
+- 1 large egg plus 1 yolk, beaten together
 - 1½ tsp kosher salt, plus more for the water
 - ¼ tsp freshly grated nutmeg (optional)
-- 115 g unsalted butter (8 tbsp), for the sauce
+
+**Sauce**
+
 - 45 g pepitas (⅓ cup; Original Porcini are great here)
+- 85 g unsalted butter (6 tbsp)
+- 80 g gnocchi cooking water (⅓ cup), plus more as needed
 - 1 lemon, zested, half of it juiced
 - ¾ cup fresh basil leaves, torn
 - ½ tsp black pepper
@@ -24,16 +33,29 @@ original: https://claude.ai/code/session_01C71v8nE3PYbwr8Kw4uPYEm
 
 ## Steps
 
-1. **Bake the potatoes.** Heat the oven to 400°F. Prick the potatoes a few times with a fork and bake directly on the rack, unwrapped, until completely soft and a knife slides through with no resistance, 55–70 minutes depending on size. Underbaked potatoes leave lumps that never go away. *(timer: 60 min)*
-2. **Rice them hot.** As soon as you can handle them, halve the potatoes and scoop the flesh into a ricer, working in batches. Rice onto a clean counter or sheet pan and spread the shreds out in a loose layer. Let them steam for 5 minutes. *(timer: 5 min)*
-3. **Make the dough.** Scatter the salt and nutmeg over the riced potato, then half of the flour. Drizzle the egg over the top. Using a bench scraper, chop and fold the mixture rather than kneading it. Add the rest of the flour a handful at a time and keep folding just until a soft, slightly tacky dough holds together — 1 to 2 minutes total. Stop there.
-4. **Test one.** Bring a small pot of salted water to a boil. Pinch off a walnut of dough, roll it, and cook until it floats plus 30 seconds. Taste it. If it dissolved, fold in 2 more tablespoons of flour and test again; if it held and ate tender, roll the rest. *(timer: 3 min)*
-5. **Roll and cut.** On a floured counter, cut the dough into 6 pieces. Roll each into a ¾-inch rope with light, even pressure from the center outward, then cut into 1-inch pillows. Set them on floured sheet pans, not touching. For ridges, roll each one down the back of a fork with your thumb — optional, but they hold sauce better.
-6. **Toast the pepitas and brown the butter.** Toast the pepitas in a dry skillet over medium until they pop and smell nutty, 3–4 minutes. Set aside. In the same pan, melt the butter over medium and cook, swirling, until the foam subsides and the milk solids turn deep amber and smell like toasted nuts, 4–6 minutes. Kill the heat immediately. *(timer: 8 min)*
-7. **Boil the gnocchi in batches.** Bring a large pot of well-salted water to a gentle boil — a hard rolling boil tears them apart. Cook in batches: drop them in, wait for them to float, give them 30 seconds more, and lift them out with a spider. *(timer: 3 min)*
-8. **Sauce it.** Off the heat, add the lemon juice and zest to the brown butter — it will sputter. Add the drained gnocchi with a splash of pasta water and toss gently over low heat until glossy, about a minute. Fold in the toasted pepitas, basil and black pepper. *(timer: 1 min)*
-9. **Serve.** Plate and finish with the grated cheese and a few more torn basil leaves.
+1. **Start the potatoes in the microwave.** Heat the oven to 450°F. Prick each potato all over with a fork so steam can escape. Microwave until they start to soften at the ends, turning them over halfway. *(timer: 12 min)*
+2. **Finish in the oven.** Bake directly on the rack, unwrapped, until they give easily when squeezed and a knife slides through with no resistance, 18–25 minutes. The dry heat drives off water and concentrates the flavor. Underbaked potatoes leave lumps that never go away. *(timer: 20 min)*
+3. **Rice them hot and weigh.** Hold each potato in a towel, peel it while hot, and rice it onto a sheet pan. Spread it thin and let it steam off. Weigh 600 g into a wide bowl or onto the counter. If you come up short, use 25 g flour for every 100 g potato. *(timer: 5 min)*
+4. **Make the dough.** Fold the egg gently into the warm potato with a fork. Scatter over the flour, salt and nutmeg all at once and fold until no dry flour shows. Turn out and press and fold for about 1 minute, just until smooth and slightly tacky. Stop there; more working makes them heavy. *(timer: 1 min)*
+5. **Test one.** Drop a walnut of dough into gently boiling salted water and cook until it floats, plus 30 seconds. If it holds and eats tender, roll the rest. If it falls apart, fold in 15 g flour (2 tbsp) and test again. *(timer: 3 min)*
+6. **Roll and cut.** On a lightly floured counter, cut the dough into 6 pieces. Roll each into a ¾-inch rope with light pressure from the center outward, then cut into 1-inch pillows. Set them on floured sheet pans, not touching. For ridges, roll each one down the back of a fork with your thumb; optional, but they hold sauce better.
+7. **Toast the pepitas and brown the butter.** Bring a large pot of well-salted water to a gentle boil. Meanwhile, toast the pepitas in a wide dry skillet over medium until they pop and smell nutty, 3–4 minutes, then set aside. Melt the butter in the same pan and swirl until the milk solids are deep amber and smell like toasted nuts, 4–6 minutes. Take it off the heat right away. *(timer: 8 min)*
+8. **Boil in batches.** Keep the water at a gentle boil; a hard one tears them apart. Cook until they float, plus 30 seconds, and lift them out with a spider. Save the cooking water. *(timer: 3 min)*
+9. **Build the sauce.** Carefully add 80 g of the cooking water to the brown butter; it will sputter. Simmer over medium, swirling, until it looks creamy instead of oily. Add the gnocchi and toss gently until glazed, with a splash more water if it tightens. *(timer: 2 min)*
+10. **Finish off the heat.** Fold in the lemon zest and juice, black pepper, and most of the pepitas and basil. Lemon and basil taste brighter and stay greener when they don't cook. Top with the cheese and the rest of the pepitas and basil, and serve right away.
 
 ## Notes
 
-**Why baking, not boiling.** A boiled potato absorbs water, and every bit of that water has to be offset with more flour, which makes leaden gnocchi. Baked russets come out dry and mealy. Don't wrap them in foil; that steams them.
+**Why weigh.** Potatoes lose a different amount of water every time, so a cup measure of flour can't be right twice. The flour here is 25% of the riced potato's weight.
+
+**Why baking, not boiling.** A boiled potato takes on water, which then has to be offset with more flour, and that makes leaden gnocchi. Don't wrap the potatoes in foil either; that steams them.
+
+**No microwave.** Bake the potatoes at 400°F for 55–70 minutes.
+
+**When basil is out of season.** Fry 12 sage leaves in the butter as it browns, lift them out when crisp, and crumble them over the top.
+
+**Make ahead.** Shaped gnocchi turn sticky if they sit, so boil or freeze them within about an hour. Freeze solid in a single layer on the sheet pan, then bag. Boil straight from frozen in small batches, about a minute longer.
+
+## Crisped
+
+After boiling, drain the gnocchi well and let them steam dry on an oiled sheet pan. Brown them in a single layer in a nonstick or cast-iron skillet with 1 tbsp oil, without moving them, until golden on one side. Then toss with the sauce. Good for leftovers too. *(timer: 3 min)*
