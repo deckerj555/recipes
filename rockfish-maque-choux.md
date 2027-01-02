@@ -54,3 +54,43 @@ Drop step 3 (browning the okra); everything else stands, with three adjustments:
 **Peppers.** If sweet peppers aren't available, use **two poblanos** instead (mild, and a common choice in Southwest-leaning versions), or one poblano plus a red bell for color and sweetness. Char and peel the poblanos first, same as for the chile verde.
 
 **Browning.** Since the okra step provided most of the caramelization, let the corn sit undisturbed for two minutes when it first hits the pan before you start stirring.
+
+## Black-eyed pea version (winter)
+
+A New Year's Day version for when fresh corn and okra are gone: frozen corn, black-eyed peas for luck, and no cream. The fish gets only salt and pepper. Mild, about 45 minutes. Serves 4.
+
+**Ingredients**
+
+- 4 rockfish fillets (about 170 g / 6 oz each)
+- 1 tsp kosher salt, for the fish
+- 450 g frozen sweet corn (1 lb), thawed
+- 120 g chicken stock (½ cup)
+- 115 g thick-cut bacon (4 oz), chopped
+- 1 medium yellow onion, diced
+- 1 red bell pepper, diced
+- 2 garlic cloves, minced
+- 3 fresh thyme sprigs
+- 150 g cherry tomatoes (1 cup), halved
+- 250 g cooked black-eyed peas (one 15 oz can, drained)
+- 45 g unsalted butter (3 tbsp), divided
+- 4 scallions, sliced, divided
+- 1 lemon
+- 1 tbsp neutral oil
+- Black pepper
+
+**Steps**
+
+1. **Salt the fish.** Pat the fillets very dry, season with the salt, and refrigerate uncovered while you make everything else.
+2. **Make the corn cream.** Blend a third of the corn (150 g) with the stock until smooth. This replaces the milky pulp you'd scrape from fresh cobs. Pat the rest of the corn dry so it browns.
+3. **Render the bacon.** Cook the bacon in a 12-inch skillet over medium heat until crisp. Lift it into a bowl and leave about 2 tbsp of fat in the pan. *(timer: 7 min)*
+4. **Brown the corn.** Raise the heat to medium-high and spread the dry corn in a single layer. Leave it alone for 2 minutes, then stir now and then until browned in spots. Tip it into the bowl with the bacon. *(timer: 5 min)*
+5. **Soften the vegetables.** Lower the heat to medium. Cook the onion and bell pepper until soft, with a splash of water if the pan gets dark. Add the garlic and thyme for the last minute. *(timer: 7 min)*
+6. **Bring it together.** Add the tomatoes, corn cream, browned corn and bacon, and black-eyed peas. Simmer over medium-low, stirring now and then, until thick and spoonable. *(timer: 8 min)*
+7. **Finish the maque choux.** Pull the thyme stems. Stir in 30 g (2 tbsp) of the butter, a squeeze of lemon and half the scallions. Taste for salt and pepper, cover, and keep warm off the heat.
+8. **Sear the fish.** Pat the fish dry again and add black pepper. Heat the oil in a second skillet over medium-high until it shimmers. Lay the fillets in, press gently for 10 seconds so they stay flat, and leave them until golden and they release easily. *(timer: 3 min)*
+9. **Flip and baste.** Flip, add the remaining 15 g (1 tbsp) of butter, and spoon it over the fish until it's opaque and flakes easily at the thickest part. *(timer: 1 min 30 sec)*
+10. **Serve.** Spoon the maque choux into shallow bowls, loosening it with a splash of stock if it has tightened. Set the fish on top with the remaining scallions and lemon wedges.
+
+If the corn is still frozen, rinse it in a colander under cool water for a minute or two, then drain and pat dry. Frozen black-eyed peas work too: simmer in salted water until creamy, then drain and measure. To stretch it, add a second can of peas and another 60 g (¼ cup) of stock.
+
+Cod and lingcod work the same way. Halibut is thicker, so give it 4 to 5 minutes on the first side. Petrale sole is thinner and needs about 2 minutes, then 1.
